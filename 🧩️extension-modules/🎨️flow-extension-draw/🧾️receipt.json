@@ -1,0 +1,13 @@
+{
+  "schema": "semio.plugin.component-receipt/v1",
+  "pluginId": "flow-extension-draw",
+  "packageId": "semio:flow-extension-draw",
+  "profile": "prototype",
+  "target": "wasm32-wasip2",
+  "wasmSha256": "d77c24d47de4a9fe3f50055bccdf79acbedfaa2261a3553aabcc4406b0b50e1c",
+  "wasmBytes": 70625873,
+  "semanticDescriptorSha256": "ac61a6e6942c9fdc82fc1a3e2994794f9aa45f489e3d40e8e04f17828e3c12e2",
+  "toolchain": "rustc 1.99.0-nightly (9f36de775bc636c8e88c31a173c2bcb6995956a0)",
+  "sourceTreeDigest": "befbd0c0d3d62d0923f65ca0dd2a5589889f6805c3b1f873896580afe852baee",
+  "provenanceSha256": "b3ca5f40b23337336f77026fe353bddb1d7407c34fcb443cada7940f727927aa"
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "semio.plugin.component-receipt/v1",
+  "pluginId": "flow",
+  "packageId": "semio:flow",
+  "profile": "prototype",
+  "target": "wasm32-wasip2",
+  "wasmSha256": "01400ac66e0c713fc4f16c3e41e0a7604fbfa506f02d35dec60824c0624b2c29",
+  "wasmBytes": 350310076,
+  "semanticDescriptorSha256": "1249c577fc9034395296d35d1f41e9ffcc36ab898a097cd84bac04222d9f0622",
+  "toolchain": "rustc 1.99.0-nightly (9f36de775bc636c8e88c31a173c2bcb6995956a0)",
+  "sourceTreeDigest": "7e2295779a844d03f3f4c7fd91b2e0469f9f34c7c5e343bf6c844defd54f4b4f",
+  "provenanceSha256": "dd8046ececad0a83b58ca64b64f92fd26d86c85dfbc5a8877e77222305c1786e"
+}

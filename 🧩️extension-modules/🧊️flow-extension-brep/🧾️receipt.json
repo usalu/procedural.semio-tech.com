@@ -1,0 +1,13 @@
+{
+  "schema": "semio.plugin.component-receipt/v1",
+  "pluginId": "flow-extension-brep",
+  "packageId": "semio:flow-extension-brep",
+  "profile": "prototype",
+  "target": "wasm32-wasip2",
+  "wasmSha256": "02797ca00456bfa0a13526aa91161169d8086643f1e9707c88f676cbf6c4a32f",
+  "wasmBytes": 91362419,
+  "semanticDescriptorSha256": "99edc19b0354ff669b6f7ea18aca57c614cfe7e7a59b7157d2c4c7b3f69a45be",
+  "toolchain": "rustc 1.99.0-nightly (9f36de775bc636c8e88c31a173c2bcb6995956a0)",
+  "sourceTreeDigest": "39c2d6eebe5edf01fdacf0690e67019135439db4dae1c37915d0db81bd78323d",
+  "provenanceSha256": "a605efe3953e6b448bb0a904b6827ae203cc2b52c6af9f0c6832295381a7c889"
+}
