@@ -1,910 +1,311 @@
 {
  "schemaVersion": 1,
  "trial": true,
+ "trialIdentity": "01f12a01-d22a-4f44-9e91-2f5afe3da0fb",
+ "availability": {
+  "generation3d": false,
+  "generation2d": false
+ },
  "host": "procedural.semio-tech.com",
- "appChannel": 27,
+ "appChannel": 29,
  "keepsDocuments": true,
  "editors": [
   "generation2d",
   "generation3d"
  ],
- "components": [
-  {
-   "id": "flow",
-   "directory": "🔌️plugin-modules/🌊️flow"
-  },
-  {
-   "id": "flow-extension-brep",
-   "directory": "🧩️extension-modules/🧊️flow-extension-brep"
-  },
-  {
-   "id": "flow-extension-draw",
-   "directory": "🧩️extension-modules/🎨️flow-extension-draw"
-  },
-  {
-   "id": "flow-extension-math",
-   "directory": "🧩️extension-modules/🧮️flow-extension-math"
-  },
-  {
-   "id": "procedural",
-   "directory": "🔌️plugin-modules/🌀️procedural"
-  }
- ],
+ "components": [],
  "firstLoad": {
-  "generation2d": [
-   "🔌️plugin-modules/🌀️procedural/semio_hub_procedural_component.86aa30be94d250a7.core3.wasm.gz.bin",
-   "🔌️plugin-modules/🌀️procedural/semio_hub_procedural_component.d1bc20288bacb827.core2.wasm.gz.bin",
-   "🔌️plugin-modules/🌀️procedural/semio_hub_procedural_component.fc6910d71c8e6381.core.wasm.gz.bin",
-   "🔌️plugin-modules/🌊️flow/semio_hub_flow_component.7e4ea574af169871.core.wasm.gz.bin",
-   "🔌️plugin-modules/🌊️flow/semio_hub_flow_component.86aa30be94d250a7.core3.wasm.gz.bin",
-   "🔌️plugin-modules/🌊️flow/semio_hub_flow_component.d1bc20288bacb827.core2.wasm.gz.bin",
-   "🧩️extension-modules/🎨️flow-extension-draw/semio_s_plugin_flow_draw_component.2a703d06b60eb0b3.core.wasm.gz.bin",
-   "🧩️extension-modules/🎨️flow-extension-draw/semio_s_plugin_flow_draw_component.86aa30be94d250a7.core3.wasm.gz.bin",
-   "🧩️extension-modules/🎨️flow-extension-draw/semio_s_plugin_flow_draw_component.d1bc20288bacb827.core2.wasm.gz.bin",
-   "assets/flow_core_bg-BW06qc74.wasm"
-  ],
-  "generation3d": [
-   "🔌️plugin-modules/🌀️procedural/semio_hub_procedural_component.86aa30be94d250a7.core3.wasm.gz.bin",
-   "🔌️plugin-modules/🌀️procedural/semio_hub_procedural_component.d1bc20288bacb827.core2.wasm.gz.bin",
-   "🔌️plugin-modules/🌀️procedural/semio_hub_procedural_component.fc6910d71c8e6381.core.wasm.gz.bin",
-   "🔌️plugin-modules/🌊️flow/semio_hub_flow_component.7e4ea574af169871.core.wasm.gz.bin",
-   "🔌️plugin-modules/🌊️flow/semio_hub_flow_component.86aa30be94d250a7.core3.wasm.gz.bin",
-   "🔌️plugin-modules/🌊️flow/semio_hub_flow_component.d1bc20288bacb827.core2.wasm.gz.bin",
-   "🧩️extension-modules/🧊️flow-extension-brep/semio_s_plugin_flow_brep_component.2c80198b7e1d8796.core.wasm.gz.bin",
-   "🧩️extension-modules/🧊️flow-extension-brep/semio_s_plugin_flow_brep_component.86aa30be94d250a7.core3.wasm.gz.bin",
-   "🧩️extension-modules/🧊️flow-extension-brep/semio_s_plugin_flow_brep_component.d1bc20288bacb827.core2.wasm.gz.bin",
-   "🧩️extension-modules/🧮️flow-extension-math/semio_s_plugin_flow_math_component.86aa30be94d250a7.core3.wasm.gz.bin",
-   "🧩️extension-modules/🧮️flow-extension-math/semio_s_plugin_flow_math_component.c386c02c4ac8982a.core.wasm.gz.bin",
-   "🧩️extension-modules/🧮️flow-extension-math/semio_s_plugin_flow_math_component.d1bc20288bacb827.core2.wasm.gz.bin",
-   "assets/flow_core_bg-BW06qc74.wasm"
-  ]
+  "generation2d": [],
+  "generation3d": []
  },
- "files": [
+ "previewStartup": [
   {
-   "path": ".nojekyll",
-   "bytes": 0
+   "path": "assets/🌐️-B7KIW6KF.js",
+   "bytes": 745202,
+   "sha256": "abe58f2762b5c9bdf380d6da64bd90cef392597b8b197e018240afad536bf07d"
   },
   {
-   "path": "404.html",
-   "bytes": 1853
-  },
-  {
-   "path": "CNAME",
-   "bytes": 26
-  },
-  {
-   "path": "assets/KaTeX_AMS-Regular-BQhdFMY1.woff2",
-   "bytes": 28076
-  },
-  {
-   "path": "assets/KaTeX_AMS-Regular-DMm9YOAa.woff",
-   "bytes": 33516
-  },
-  {
-   "path": "assets/KaTeX_AMS-Regular-DRggAlZN.ttf",
-   "bytes": 63632
-  },
-  {
-   "path": "assets/KaTeX_Caligraphic-Bold-ATXxdsX0.ttf",
-   "bytes": 12368
-  },
-  {
-   "path": "assets/KaTeX_Caligraphic-Bold-BEiXGLvX.woff",
-   "bytes": 7716
-  },
-  {
-   "path": "assets/KaTeX_Caligraphic-Bold-Dq_IR9rO.woff2",
-   "bytes": 6912
-  },
-  {
-   "path": "assets/KaTeX_Caligraphic-Regular-CTRA-rTL.woff",
-   "bytes": 7656
-  },
-  {
-   "path": "assets/KaTeX_Caligraphic-Regular-Di6jR-x-.woff2",
-   "bytes": 6908
-  },
-  {
-   "path": "assets/KaTeX_Caligraphic-Regular-wX97UBjC.ttf",
-   "bytes": 12344
-  },
-  {
-   "path": "assets/KaTeX_Fraktur-Bold-BdnERNNW.ttf",
-   "bytes": 19584
-  },
-  {
-   "path": "assets/KaTeX_Fraktur-Bold-BsDP51OF.woff",
-   "bytes": 13296
-  },
-  {
-   "path": "assets/KaTeX_Fraktur-Bold-CL6g_b3V.woff2",
-   "bytes": 11348
-  },
-  {
-   "path": "assets/KaTeX_Fraktur-Regular-CB_wures.ttf",
-   "bytes": 19572
-  },
-  {
-   "path": "assets/KaTeX_Fraktur-Regular-CTYiF6lA.woff2",
-   "bytes": 11316
-  },
-  {
-   "path": "assets/KaTeX_Fraktur-Regular-Dxdc4cR9.woff",
-   "bytes": 13208
-  },
-  {
-   "path": "assets/KaTeX_Main-Bold-Cx986IdX.woff2",
-   "bytes": 25324
-  },
-  {
-   "path": "assets/KaTeX_Main-Bold-Jm3AIy58.woff",
-   "bytes": 29912
-  },
-  {
-   "path": "assets/KaTeX_Main-Bold-waoOVXN0.ttf",
-   "bytes": 51336
-  },
-  {
-   "path": "assets/KaTeX_Main-BoldItalic-DxDJ3AOS.woff2",
-   "bytes": 16780
-  },
-  {
-   "path": "assets/KaTeX_Main-BoldItalic-DzxPMmG6.ttf",
-   "bytes": 32968
-  },
-  {
-   "path": "assets/KaTeX_Main-BoldItalic-SpSLRI95.woff",
-   "bytes": 19412
-  },
-  {
-   "path": "assets/KaTeX_Main-Italic-3WenGoN9.ttf",
-   "bytes": 33580
-  },
-  {
-   "path": "assets/KaTeX_Main-Italic-BMLOBm91.woff",
-   "bytes": 19676
-  },
-  {
-   "path": "assets/KaTeX_Main-Italic-NWA7e6Wa.woff2",
-   "bytes": 16988
-  },
-  {
-   "path": "assets/KaTeX_Main-Regular-B22Nviop.woff2",
-   "bytes": 26272
-  },
-  {
-   "path": "assets/KaTeX_Main-Regular-Dr94JaBh.woff",
-   "bytes": 30772
-  },
-  {
-   "path": "assets/KaTeX_Main-Regular-ypZvNtVU.ttf",
-   "bytes": 53580
-  },
-  {
-   "path": "assets/KaTeX_Math-BoldItalic-B3XSjfu4.ttf",
-   "bytes": 31196
-  },
-  {
-   "path": "assets/KaTeX_Math-BoldItalic-CZnvNsCZ.woff2",
-   "bytes": 16400
-  },
-  {
-   "path": "assets/KaTeX_Math-BoldItalic-iY-2wyZ7.woff",
-   "bytes": 18668
-  },
-  {
-   "path": "assets/KaTeX_Math-Italic-DA0__PXp.woff",
-   "bytes": 18748
-  },
-  {
-   "path": "assets/KaTeX_Math-Italic-flOr_0UB.ttf",
-   "bytes": 31308
-  },
-  {
-   "path": "assets/KaTeX_Math-Italic-t53AETM-.woff2",
-   "bytes": 16440
-  },
-  {
-   "path": "assets/KaTeX_SansSerif-Bold-CFMepnvq.ttf",
-   "bytes": 24504
-  },
-  {
-   "path": "assets/KaTeX_SansSerif-Bold-D1sUS0GD.woff2",
-   "bytes": 12216
-  },
-  {
-   "path": "assets/KaTeX_SansSerif-Bold-DbIhKOiC.woff",
-   "bytes": 14408
-  },
-  {
-   "path": "assets/KaTeX_SansSerif-Italic-C3H0VqGB.woff2",
-   "bytes": 12028
-  },
-  {
-   "path": "assets/KaTeX_SansSerif-Italic-DN2j7dab.woff",
-   "bytes": 14112
-  },
-  {
-   "path": "assets/KaTeX_SansSerif-Italic-YYjJ1zSn.ttf",
-   "bytes": 22364
-  },
-  {
-   "path": "assets/KaTeX_SansSerif-Regular-BNo7hRIc.ttf",
-   "bytes": 19436
-  },
-  {
-   "path": "assets/KaTeX_SansSerif-Regular-CS6fqUqJ.woff",
-   "bytes": 12316
-  },
-  {
-   "path": "assets/KaTeX_SansSerif-Regular-DDBCnlJ7.woff2",
-   "bytes": 10344
-  },
-  {
-   "path": "assets/KaTeX_Script-Regular-C5JkGWo-.ttf",
-   "bytes": 16648
-  },
-  {
-   "path": "assets/KaTeX_Script-Regular-D3wIWfF6.woff2",
-   "bytes": 9644
-  },
-  {
-   "path": "assets/KaTeX_Script-Regular-D5yQViql.woff",
-   "bytes": 10588
-  },
-  {
-   "path": "assets/KaTeX_Size1-Regular-C195tn64.woff",
-   "bytes": 6496
-  },
-  {
-   "path": "assets/KaTeX_Size1-Regular-Dbsnue_I.ttf",
-   "bytes": 12228
-  },
-  {
-   "path": "assets/KaTeX_Size1-Regular-mCD8mA8B.woff2",
-   "bytes": 5468
-  },
-  {
-   "path": "assets/KaTeX_Size2-Regular-B7gKUWhC.ttf",
-   "bytes": 11508
-  },
-  {
-   "path": "assets/KaTeX_Size2-Regular-Dy4dx90m.woff2",
-   "bytes": 5208
-  },
-  {
-   "path": "assets/KaTeX_Size2-Regular-oD1tc_U0.woff",
-   "bytes": 6188
-  },
-  {
-   "path": "assets/KaTeX_Size3-Regular-CTq5MqoE.woff",
-   "bytes": 4420
-  },
-  {
-   "path": "assets/KaTeX_Size3-Regular-DgpXs0kz.ttf",
-   "bytes": 7588
-  },
-  {
-   "path": "assets/KaTeX_Size4-Regular-BF-4gkZK.woff",
-   "bytes": 5980
-  },
-  {
-   "path": "assets/KaTeX_Size4-Regular-DWFBv043.ttf",
-   "bytes": 10364
-  },
-  {
-   "path": "assets/KaTeX_Size4-Regular-Dl5lxZxV.woff2",
-   "bytes": 4928
-  },
-  {
-   "path": "assets/KaTeX_Typewriter-Regular-C0xS9mPB.woff",
-   "bytes": 16028
-  },
-  {
-   "path": "assets/KaTeX_Typewriter-Regular-CO6r4hn1.woff2",
-   "bytes": 13568
-  },
-  {
-   "path": "assets/KaTeX_Typewriter-Regular-D3Ib7_Hf.ttf",
-   "bytes": 27556
-  },
-  {
-   "path": "assets/flow_core-COfxIV-g.js",
-   "bytes": 36337
-  },
-  {
-   "path": "assets/flow_core_bg-BW06qc74.wasm",
-   "bytes": 35873461
-  },
-  {
-   "path": "assets/framework_editor-BdR1x6UD.js",
-   "bytes": 35991
-  },
-  {
-   "path": "assets/framework_editor_bg-c2zLMVDT.wasm",
-   "bytes": 4741063
-  },
-  {
-   "path": "assets/framework_os_node_graph-8zgYpr1D.js",
-   "bytes": 54177
-  },
-  {
-   "path": "assets/framework_os_node_graph_bg-uxIlI9Tz.wasm",
-   "bytes": 11014640
-  },
-  {
-   "path": "assets/framework_surface-DmjIR9Bk.js",
-   "bytes": 46068
-  },
-  {
-   "path": "assets/framework_surface_bg-D3rS4b2y.wasm",
-   "bytes": 7113167
-  },
-  {
-   "path": "assets/katex-B8kJ7YDN.js",
-   "bytes": 261331
-  },
-  {
-   "path": "assets/katex-DvZyl1bz.css",
-   "bytes": 28946
-  },
-  {
-   "path": "assets/pdf-QEvVF0De.js",
-   "bytes": 415192
-  },
-  {
-   "path": "assets/pdf.worker.min-Bol1FlMW.js",
-   "bytes": 93
-  },
-  {
-   "path": "assets/pdf.worker.min-iDqQPrd3.mjs",
-   "bytes": 1232303
-  },
-  {
-   "path": "assets/preload-helper-C0vnYQH8.js",
-   "bytes": 1228
-  },
-  {
-   "path": "assets/⚛️play-shell-SxuD-EZ_.css",
-   "bytes": 18596
-  },
-  {
-   "path": "assets/⚛️play-shell-tsye49x1.js",
-   "bytes": 6221020
-  },
-  {
-   "path": "assets/🌐️-DcyF-Umr.css",
-   "bytes": 345777
-  },
-  {
-   "path": "assets/🌐️-lFUC4CtX.js",
-   "bytes": 67365
+   "path": "assets/🌐️-DzMZGMpx.css",
+   "bytes": 377984,
+   "sha256": "8477bf44585eb2c8700c10f43a77e1cede0b93e3dc095210208f9d6c1e30139d"
   },
   {
    "path": "assets/📏️size-32-De0rOrkL.ico",
-   "bytes": 840
-  },
-  {
-   "path": "assets/🔤️MapLabelSans-D12gYml4.ttf",
-   "bytes": 26772
+   "bytes": 840,
+   "sha256": "a54bfa1076d71cc4f34810cc64506b52deb537ad3a07589ca1a1a4c07ed96399"
   },
   {
    "path": "assets/🖋️vector-Bz7p0EUn.svg",
-   "bytes": 735
+   "bytes": 735,
+   "sha256": "002f93fb918271482859e596cfbd084649bef0d0f8b39d4766cb518ba485f08b"
   },
   {
-   "path": "assets/🟦️-CrSbIQL3.js",
-   "bytes": 1051177
+   "path": "assets/🗜️compressed-Aq3Lc0BN.woff2",
+   "bytes": 59764,
+   "sha256": "5ce7d4a89e1b3e3ae88625ab1fd70b84bd97f52bb894a66c1624622a07a996f9"
   },
   {
-   "path": "assets/🟦️-FTFZA0so.js",
-   "bytes": 8428
+   "path": "assets/🗜️compressed-B16UBQgC.woff2",
+   "bytes": 67232,
+   "sha256": "d21273fd1d5cb812c44a1ca5fc41de5049b6ba8b07ed821de056336c02899b15"
   },
   {
-   "path": "assets/🟦️-Gj2egV4u.js",
-   "bytes": 20927
+   "path": "assets/🗜️compressed-BAr6OUWw.woff2",
+   "bytes": 51812,
+   "sha256": "ede5d2e88744d1e2491827d895d66c0be5f98b5d55bbd82e87f5f09bee69c545"
   },
   {
-   "path": "assets/🟦️-eCRRMAoL.js",
-   "bytes": 1758710
+   "path": "assets/🗜️compressed-BHIko4x4.woff2",
+   "bytes": 7256,
+   "sha256": "98859e42c1e96017c640e297e566c0078f49e19ef37dff70026da32a1923260f"
   },
   {
-   "path": "assets/🟨️-lcuUrYFI.js",
-   "bytes": 27770
+   "path": "assets/🗜️compressed-BNNCfF1b.woff2",
+   "bytes": 10004,
+   "sha256": "508677a72cd12739a71008d083096cfd96c1c35641275861a1e62ee394367f4a"
+  },
+  {
+   "path": "assets/🗜️compressed-BdasWIJ_.woff2",
+   "bytes": 51664,
+   "sha256": "42003afe1a95100ced020d0d6f83545a03fc78af3f74aea468f5f6d36950fd14"
+  },
+  {
+   "path": "assets/🗜️compressed-BsbnStKJ.woff2",
+   "bytes": 13744,
+   "sha256": "a30505e73ddd37d3f3317663aa809a264dc2c6f841dc561d58441a9e729b0135"
+  },
+  {
+   "path": "assets/🗜️compressed-C-aLqmow.woff2",
+   "bytes": 10232,
+   "sha256": "9f00923f9b73eb33d61d3278a6379ee960ec1548599d945d37c244b3f02cb05d"
+  },
+  {
+   "path": "assets/🗜️compressed-CCqdbj5z.woff2",
+   "bytes": 13500,
+   "sha256": "41e6b9f297f7d9a2df2aaa274092f76d2f72711a15ca455f7f4f4f92caf16b72"
+  },
+  {
+   "path": "assets/🗜️compressed-CIvE9Vvs.woff2",
+   "bytes": 6384,
+   "sha256": "39382b33e0b3388c735c107e359c264de4cf2152b63e4e5d58b81693640e69e4"
+  },
+  {
+   "path": "assets/🗜️compressed-CM1IekV5.woff2",
+   "bytes": 477596,
+   "sha256": "8500fcdc13b67bc10420c0adec5399f1ce9e30116babac07b3437a8b96ab09dc"
+  },
+  {
+   "path": "assets/🗜️compressed-CRD2MPcm.woff2",
+   "bytes": 34368,
+   "sha256": "dea9e72a5a998656a85ee574216e43b55f65785b47bffa41561e6881f92de53c"
+  },
+  {
+   "path": "assets/🗜️compressed-CSXr-ush.woff2",
+   "bytes": 7064,
+   "sha256": "00e8f758a05ab20500f9000e2e995beb7df1f7c5b0ec230958a4f8e7b70bc271"
+  },
+  {
+   "path": "assets/🗜️compressed-DEtXUsHT.woff2",
+   "bytes": 6364,
+   "sha256": "ce508a8d017e586bdf7c8c984eb2e78817550a6ab917a7077f048157f4a0995c"
+  },
+  {
+   "path": "assets/🗜️compressed-DFfEAlTi.woff2",
+   "bytes": 47492,
+   "sha256": "a9b6a6de69dd320861f0918e6317f7e893f53f61884126f91271d88ccfd0adb6"
+  },
+  {
+   "path": "assets/🗜️compressed-EDzsVh6N.woff2",
+   "bytes": 4848,
+   "sha256": "abf153413da680aeb69b5fc1fbe14b6808be8eb61855cb5350f79702a7f7c8bb"
+  },
+  {
+   "path": "assets/🗜️compressed-TbYNZyDU.woff2",
+   "bytes": 79040,
+   "sha256": "c35c764cdeab16a5487bf48ffeecd174faeac7f2a2de5e1f12a80a817cb6a3ab"
+  },
+  {
+   "path": "assets/🗜️compressed-X3mjR8ZR.woff2",
+   "bytes": 12164,
+   "sha256": "b31ff3a632a1e4df08964049db703cdaf091aca674c44514a8d528e7839df40b"
+  },
+  {
+   "path": "assets/🗜️compressed-a3jybn0L.woff2",
+   "bytes": 112228,
+   "sha256": "44c3150bbd3093574e7c03d1f381996899073129a061dd631102a231ce8ea7cd"
+  },
+  {
+   "path": "assets/🗜️compressed-pQlAw6oA.woff2",
+   "bytes": 15364,
+   "sha256": "f9ade076fedfdbe84bf33b952c796e8dd8144b85e3a79f9f5cfa128ac2fc06cc"
   },
   {
    "path": "index.html",
-   "bytes": 3247
+   "bytes": 2964,
+   "sha256": "c4938eb77d93dac64f0c45714d0c979dbd4231dc4c7dfe2256002eccff0e251a"
+  }
+ ],
+ "files": [
+  {
+   "path": ".nojekyll",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "404.html",
+   "bytes": 1853,
+   "sha256": "01d6cfae15dc6c2646df97721c8dd9b902fd098a1b0957a515cbdf747baae009"
+  },
+  {
+   "path": "CNAME",
+   "bytes": 26,
+   "sha256": "f35a374addb16f0d31d27c99321bd23bd2220470e43ee41a576a74b6ba8e6b55"
+  },
+  {
+   "path": "assets/🌐️-B7KIW6KF.js",
+   "bytes": 745202,
+   "sha256": "abe58f2762b5c9bdf380d6da64bd90cef392597b8b197e018240afad536bf07d"
+  },
+  {
+   "path": "assets/🌐️-DzMZGMpx.css",
+   "bytes": 377984,
+   "sha256": "8477bf44585eb2c8700c10f43a77e1cede0b93e3dc095210208f9d6c1e30139d"
+  },
+  {
+   "path": "assets/📏️size-32-De0rOrkL.ico",
+   "bytes": 840,
+   "sha256": "a54bfa1076d71cc4f34810cc64506b52deb537ad3a07589ca1a1a4c07ed96399"
+  },
+  {
+   "path": "assets/🖋️vector-Bz7p0EUn.svg",
+   "bytes": 735,
+   "sha256": "002f93fb918271482859e596cfbd084649bef0d0f8b39d4766cb518ba485f08b"
+  },
+  {
+   "path": "assets/🗜️compressed-Aq3Lc0BN.woff2",
+   "bytes": 59764,
+   "sha256": "5ce7d4a89e1b3e3ae88625ab1fd70b84bd97f52bb894a66c1624622a07a996f9"
+  },
+  {
+   "path": "assets/🗜️compressed-B16UBQgC.woff2",
+   "bytes": 67232,
+   "sha256": "d21273fd1d5cb812c44a1ca5fc41de5049b6ba8b07ed821de056336c02899b15"
+  },
+  {
+   "path": "assets/🗜️compressed-BAr6OUWw.woff2",
+   "bytes": 51812,
+   "sha256": "ede5d2e88744d1e2491827d895d66c0be5f98b5d55bbd82e87f5f09bee69c545"
+  },
+  {
+   "path": "assets/🗜️compressed-BHIko4x4.woff2",
+   "bytes": 7256,
+   "sha256": "98859e42c1e96017c640e297e566c0078f49e19ef37dff70026da32a1923260f"
+  },
+  {
+   "path": "assets/🗜️compressed-BNNCfF1b.woff2",
+   "bytes": 10004,
+   "sha256": "508677a72cd12739a71008d083096cfd96c1c35641275861a1e62ee394367f4a"
+  },
+  {
+   "path": "assets/🗜️compressed-BdasWIJ_.woff2",
+   "bytes": 51664,
+   "sha256": "42003afe1a95100ced020d0d6f83545a03fc78af3f74aea468f5f6d36950fd14"
+  },
+  {
+   "path": "assets/🗜️compressed-BsbnStKJ.woff2",
+   "bytes": 13744,
+   "sha256": "a30505e73ddd37d3f3317663aa809a264dc2c6f841dc561d58441a9e729b0135"
+  },
+  {
+   "path": "assets/🗜️compressed-C-aLqmow.woff2",
+   "bytes": 10232,
+   "sha256": "9f00923f9b73eb33d61d3278a6379ee960ec1548599d945d37c244b3f02cb05d"
+  },
+  {
+   "path": "assets/🗜️compressed-CCqdbj5z.woff2",
+   "bytes": 13500,
+   "sha256": "41e6b9f297f7d9a2df2aaa274092f76d2f72711a15ca455f7f4f4f92caf16b72"
+  },
+  {
+   "path": "assets/🗜️compressed-CIvE9Vvs.woff2",
+   "bytes": 6384,
+   "sha256": "39382b33e0b3388c735c107e359c264de4cf2152b63e4e5d58b81693640e69e4"
+  },
+  {
+   "path": "assets/🗜️compressed-CM1IekV5.woff2",
+   "bytes": 477596,
+   "sha256": "8500fcdc13b67bc10420c0adec5399f1ce9e30116babac07b3437a8b96ab09dc"
+  },
+  {
+   "path": "assets/🗜️compressed-CRD2MPcm.woff2",
+   "bytes": 34368,
+   "sha256": "dea9e72a5a998656a85ee574216e43b55f65785b47bffa41561e6881f92de53c"
+  },
+  {
+   "path": "assets/🗜️compressed-CSXr-ush.woff2",
+   "bytes": 7064,
+   "sha256": "00e8f758a05ab20500f9000e2e995beb7df1f7c5b0ec230958a4f8e7b70bc271"
+  },
+  {
+   "path": "assets/🗜️compressed-DEtXUsHT.woff2",
+   "bytes": 6364,
+   "sha256": "ce508a8d017e586bdf7c8c984eb2e78817550a6ab917a7077f048157f4a0995c"
+  },
+  {
+   "path": "assets/🗜️compressed-DFfEAlTi.woff2",
+   "bytes": 47492,
+   "sha256": "a9b6a6de69dd320861f0918e6317f7e893f53f61884126f91271d88ccfd0adb6"
+  },
+  {
+   "path": "assets/🗜️compressed-EDzsVh6N.woff2",
+   "bytes": 4848,
+   "sha256": "abf153413da680aeb69b5fc1fbe14b6808be8eb61855cb5350f79702a7f7c8bb"
+  },
+  {
+   "path": "assets/🗜️compressed-TbYNZyDU.woff2",
+   "bytes": 79040,
+   "sha256": "c35c764cdeab16a5487bf48ffeecd174faeac7f2a2de5e1f12a80a817cb6a3ab"
+  },
+  {
+   "path": "assets/🗜️compressed-X3mjR8ZR.woff2",
+   "bytes": 12164,
+   "sha256": "b31ff3a632a1e4df08964049db703cdaf091aca674c44514a8d528e7839df40b"
+  },
+  {
+   "path": "assets/🗜️compressed-a3jybn0L.woff2",
+   "bytes": 112228,
+   "sha256": "44c3150bbd3093574e7c03d1f381996899073129a061dd631102a231ce8ea7cd"
+  },
+  {
+   "path": "assets/🗜️compressed-pQlAw6oA.woff2",
+   "bytes": 15364,
+   "sha256": "f9ade076fedfdbe84bf33b952c796e8dd8144b85e3a79f9f5cfa128ac2fc06cc"
+  },
+  {
+   "path": "index.html",
+   "bytes": 2964,
+   "sha256": "c4938eb77d93dac64f0c45714d0c979dbd4231dc4c7dfe2256002eccff0e251a"
   },
   {
    "path": "og.png",
-   "bytes": 40531
+   "bytes": 40531,
+   "sha256": "2fcf038630d49baad110a2e8e74a315304514f2b2768b9c2debd0298988da701"
   },
   {
-   "path": "renderer-modules/canvas-fonts/🔤️MapLabelSans.ttf",
-   "bytes": 26772
-  },
-  {
-   "path": "renderer-modules/compiler-fonts/⌨️LibertinusMono-Regular.otf",
-   "bytes": 59264
-  },
-  {
-   "path": "renderer-modules/compiler-fonts/📖️LibertinusSerif-Regular.otf",
-   "bytes": 337132
-  },
-  {
-   "path": "renderer-modules/compiler-fonts/🔤️NotoColorEmoji-subset.ttf",
-   "bytes": 152308
-  },
-  {
-   "path": "renderer-modules/compiler-fonts/🖋️LibertinusSerif-Italic.otf",
-   "bytes": 332312
-  },
-  {
-   "path": "renderer-modules/compiler-fonts/🧮️LibertinusMath-Regular.otf",
-   "bytes": 588848
-  },
-  {
-   "path": "renderer-modules/emoji-fallback/🔤️outline.ttf",
-   "bytes": 888960
-  },
-  {
-   "path": "renderer-modules/icon-pack/🔣️.json",
-   "bytes": 883543
-  },
-  {
-   "path": "renderer-modules/package-assets/🧰️framework/🔨️modules/📚️compiler/🌍️world/🔤️fonts/🔤️NotoColorEmoji-subset.ttf",
-   "bytes": 152308
-  },
-  {
-   "path": "renderer-modules/package-assets/🧰️framework/🔨️modules/🖼️assets/🔣️icons/🤖️generated/🔤️shortcodes/🔣️.json",
-   "bytes": 883543
-  },
-  {
-   "path": "renderer-modules/package-assets/🧰️framework/🔨️modules/🖼️canvas/🖼️assets/🔤️MapLabelSans.ttf",
-   "bytes": 26772
+   "path": "sw-preview-v2.js",
+   "bytes": 33841,
+   "sha256": "6c3c8f113f667a69a192ca60835920e4b2c0a993d3505dc7a81bc7b8efc8c8d2"
   },
   {
    "path": "sw.js",
-   "bytes": 7141
-  },
-  {
-   "path": "🔌️plugin-modules/🌀️procedural/semio_hub_procedural_component.86aa30be94d250a7.core3.wasm.gz.bin",
-   "bytes": 324
-  },
-  {
-   "path": "🔌️plugin-modules/🌀️procedural/semio_hub_procedural_component.d1bc20288bacb827.core2.wasm.gz.bin",
-   "bytes": 556
-  },
-  {
-   "path": "🔌️plugin-modules/🌀️procedural/semio_hub_procedural_component.fc6910d71c8e6381.core.wasm.gz.bin",
-   "bytes": 38422752
-  },
-  {
-   "path": "🔌️plugin-modules/🌀️procedural/semio_hub_procedural_component.js",
-   "bytes": 833000
-  },
-  {
-   "path": "🔌️plugin-modules/🌀️procedural/🌉️bridge.js",
-   "bytes": 62307
-  },
-  {
-   "path": "🔌️plugin-modules/🌀️procedural/🔣️.json",
-   "bytes": 993236
-  },
-  {
-   "path": "🔌️plugin-modules/🌀️procedural/🛂️.descriptor.semio",
-   "bytes": 314769
-  },
-  {
-   "path": "🔌️plugin-modules/🌀️procedural/🟨️.js",
-   "bytes": 9688
-  },
-  {
-   "path": "🔌️plugin-modules/🌀️procedural/🧾️receipt.json",
-   "bytes": 640
-  },
-  {
-   "path": "🔌️plugin-modules/🌊️flow/semio_hub_flow_component.7e4ea574af169871.core.wasm.gz.bin",
-   "bytes": 54882520
-  },
-  {
-   "path": "🔌️plugin-modules/🌊️flow/semio_hub_flow_component.86aa30be94d250a7.core3.wasm.gz.bin",
-   "bytes": 324
-  },
-  {
-   "path": "🔌️plugin-modules/🌊️flow/semio_hub_flow_component.d1bc20288bacb827.core2.wasm.gz.bin",
-   "bytes": 556
-  },
-  {
-   "path": "🔌️plugin-modules/🌊️flow/semio_hub_flow_component.js",
-   "bytes": 832982
-  },
-  {
-   "path": "🔌️plugin-modules/🌊️flow/🌉️bridge.js",
-   "bytes": 62301
-  },
-  {
-   "path": "🔌️plugin-modules/🌊️flow/🔣️.json",
-   "bytes": 305336
-  },
-  {
-   "path": "🔌️plugin-modules/🌊️flow/🛂️.descriptor.semio",
-   "bytes": 92621
-  },
-  {
-   "path": "🔌️plugin-modules/🌊️flow/🟨️.js",
-   "bytes": 9688
-  },
-  {
-   "path": "🔌️plugin-modules/🌊️flow/🧾️receipt.json",
-   "bytes": 628
-  },
-  {
-   "path": "🔌️plugin-modules/🧵️shard/🟨️shard-worker.js",
-   "bytes": 67443
-  },
-  {
-   "path": "🔌️plugin-modules/🪞️vendor/🔤️guestslim-typst-fonts.bin",
-   "bytes": 8757072
-  },
-  {
-   "path": "🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/cli.js",
-   "bytes": 4896
-  },
-  {
-   "path": "🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/clocks.js",
-   "bytes": 1737
-  },
-  {
-   "path": "🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/common.js",
-   "bytes": 608
-  },
-  {
-   "path": "🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/config.js",
-   "bytes": 112
-  },
-  {
-   "path": "🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/environment.js",
-   "bytes": 463
-  },
-  {
-   "path": "🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/filesystem.js",
-   "bytes": 11099
-  },
-  {
-   "path": "🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/http.js",
-   "bytes": 31782
-  },
-  {
-   "path": "🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/in-memory-filesystem.js",
-   "bytes": 21314
-  },
-  {
-   "path": "🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/in-memory-http.js",
-   "bytes": 399
-  },
-  {
-   "path": "🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/in-memory-sockets.js",
-   "bytes": 9736
-  },
-  {
-   "path": "🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/index.js",
-   "bytes": 265
-  },
-  {
-   "path": "🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/io.js",
-   "bytes": 10836
-  },
-  {
-   "path": "🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/opfs-filesystem.js",
-   "bytes": 8949
-  },
-  {
-   "path": "🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/random.js",
-   "bytes": 1942
-  },
-  {
-   "path": "🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/sockets.js",
-   "bytes": 2433
-  },
-  {
-   "path": "🖼️assets/👆️cursor/↔️ew-resize/☀️light.svg",
-   "bytes": 894
-  },
-  {
-   "path": "🖼️assets/👆️cursor/↔️ew-resize/🌙️dark.svg",
-   "bytes": 894
-  },
-  {
-   "path": "🖼️assets/👆️cursor/↕️ns-resize/☀️light.svg",
-   "bytes": 1949
-  },
-  {
-   "path": "🖼️assets/👆️cursor/↕️ns-resize/🌙️dark.svg",
-   "bytes": 899
-  },
-  {
-   "path": "🖼️assets/👆️cursor/↗️nesw-resize/🌙️dark.svg",
-   "bytes": 936
-  },
-  {
-   "path": "🖼️assets/👆️cursor/↘️nwse-resize/☀️light.svg",
-   "bytes": 2171
-  },
-  {
-   "path": "🖼️assets/👆️cursor/↘️nwse-resize/🌙️dark.svg",
-   "bytes": 937
-  },
-  {
-   "path": "🖼️assets/👆️cursor/☑️selectable/☀️light.svg",
-   "bytes": 916
-  },
-  {
-   "path": "🖼️assets/👆️cursor/☑️selectable/🌙️dark.svg",
-   "bytes": 916
-  },
-  {
-   "path": "🖼️assets/👆️cursor/✊️grabbing/☀️light.svg",
-   "bytes": 916
-  },
-  {
-   "path": "🖼️assets/👆️cursor/✋️grab/☀️light.svg",
-   "bytes": 1960
-  },
-  {
-   "path": "🖼️assets/👆️cursor/✋️grab/🌙️dark.svg",
-   "bytes": 916
-  },
-  {
-   "path": "🖼️assets/👆️cursor/🎯️crosshair/☀️light.svg",
-   "bytes": 1370
-  },
-  {
-   "path": "🖼️assets/👆️cursor/🎯️crosshair/🌙️dark.svg",
-   "bytes": 1370
-  },
-  {
-   "path": "🖼️assets/👆️cursor/👆️pointer/☀️light.svg",
-   "bytes": 916
-  },
-  {
-   "path": "🖼️assets/👆️cursor/👆️pointer/🖋️dark-source.svg",
-   "bytes": 1977
-  },
-  {
-   "path": "🖼️assets/👆️cursor/🖱️default/☀️light.svg",
-   "bytes": 916
-  },
-  {
-   "path": "🖼️assets/👆️cursor/🖱️default/🌙️dark.svg",
-   "bytes": 916
-  },
-  {
-   "path": "🖼️assets/👆️cursor/🚫️not-allowed/☀️light.svg",
-   "bytes": 916
-  },
-  {
-   "path": "🖼️assets/👆️cursor/🚫️not-allowed/🌙️dark.svg",
-   "bytes": 916
-  },
-  {
-   "path": "🖼️assets/👆️cursor/🧭️move/✏️light-source.svg",
-   "bytes": 2503
-  },
-  {
-   "path": "🖼️assets/👆️cursor/🧭️move/🌙️dark.svg",
-   "bytes": 1373
-  },
-  {
-   "path": "🖼️assets/👆️cursor/🪭️foldable/☀️light.svg",
-   "bytes": 916
-  },
-  {
-   "path": "🖼️assets/👆️cursor/🪭️foldable/🌙️dark.svg",
-   "bytes": 916
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/⌨️share-tech-mono/🏛️latin/📖️regular/🗜️compressed.woff2",
-   "bytes": 13500
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/😀️noto-emoji/🌍️regions/📖️regular/🗜️compressed.woff2",
-   "bytes": 7256
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/😀️noto-emoji/🌐️complete/📖️regular/🗜️compressed.woff2",
-   "bytes": 477596
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/😀️noto-emoji/🌿️nature/📖️regular/🗜️compressed.woff2",
-   "bytes": 112228
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/😀️noto-emoji/🍽️food/📖️regular/🗜️compressed.woff2",
-   "bytes": 51664
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/😀️noto-emoji/🎯️activities/📖️regular/🗜️compressed.woff2",
-   "bytes": 47492
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/😀️noto-emoji/🔗️joined-forms/📖️regular/🗜️compressed.woff2",
-   "bytes": 13744
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/😀️noto-emoji/🔣️symbols/📖️regular/🗜️compressed.woff2",
-   "bytes": 34368
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/😀️noto-emoji/😀️faces/📖️regular/🗜️compressed.woff2",
-   "bytes": 67232
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/😀️noto-emoji/🚩️flags/📖️regular/🗜️compressed.woff2",
-   "bytes": 4848
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/😀️noto-emoji/🧑️people/📖️regular/🗜️compressed.woff2",
-   "bytes": 59764
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/😀️noto-emoji/🧰️objects/📖️regular/🗜️compressed.woff2",
-   "bytes": 79040
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/😀️noto-emoji/🧳️travel/📖️regular/🗜️compressed.woff2",
-   "bytes": 51812
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/😀️noto-emoji/🪉️supplement/📖️regular/🗜️compressed.woff2",
-   "bytes": 3648
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/🚀️anta/➕️latin-ext/📖️regular/🗜️compressed.woff2",
-   "bytes": 12164
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/🚀️anta/🏛️latin/📖️regular/🗜️compressed.woff2",
-   "bytes": 15364
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/🚀️anta/🔣️symbols/📖️regular/🗜️compressed.woff2",
-   "bytes": 7064
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/🚀️anta/🧮️math/📖️regular/🗜️compressed.woff2",
-   "bytes": 10232
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/🧱️kelly-slab/➕️latin-ext/📖️regular/🗜️compressed.woff2",
-   "bytes": 6364
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/🧱️kelly-slab/🏛️latin/📖️regular/🗜️compressed.woff2",
-   "bytes": 10004
-  },
-  {
-   "path": "🖼️assets/🔤️fonts/🧱️kelly-slab/🪆️cyrillic/📖️regular/🗜️compressed.woff2",
-   "bytes": 6384
-  },
-  {
-   "path": "🧩️extension-modules/🎨️flow-extension-draw/semio_s_plugin_flow_draw_component.2a703d06b60eb0b3.core.wasm.gz.bin",
-   "bytes": 7796004
-  },
-  {
-   "path": "🧩️extension-modules/🎨️flow-extension-draw/semio_s_plugin_flow_draw_component.86aa30be94d250a7.core3.wasm.gz.bin",
-   "bytes": 324
-  },
-  {
-   "path": "🧩️extension-modules/🎨️flow-extension-draw/semio_s_plugin_flow_draw_component.d1bc20288bacb827.core2.wasm.gz.bin",
-   "bytes": 556
-  },
-  {
-   "path": "🧩️extension-modules/🎨️flow-extension-draw/semio_s_plugin_flow_draw_component.js",
-   "bytes": 829208
-  },
-  {
-   "path": "🧩️extension-modules/🎨️flow-extension-draw/🌉️bridge.js",
-   "bytes": 62311
-  },
-  {
-   "path": "🧩️extension-modules/🎨️flow-extension-draw/🔣️.json",
-   "bytes": 271267
-  },
-  {
-   "path": "🧩️extension-modules/🎨️flow-extension-draw/🛂️.descriptor.semio",
-   "bytes": 114521
-  },
-  {
-   "path": "🧩️extension-modules/🎨️flow-extension-draw/🟨️.js",
-   "bytes": 9688
-  },
-  {
-   "path": "🧩️extension-modules/🎨️flow-extension-draw/🧾️receipt.json",
-   "bytes": 657
-  },
-  {
-   "path": "🧩️extension-modules/🧊️flow-extension-brep/semio_s_plugin_flow_brep_component.2c80198b7e1d8796.core.wasm.gz.bin",
-   "bytes": 12389602
-  },
-  {
-   "path": "🧩️extension-modules/🧊️flow-extension-brep/semio_s_plugin_flow_brep_component.86aa30be94d250a7.core3.wasm.gz.bin",
-   "bytes": 324
-  },
-  {
-   "path": "🧩️extension-modules/🧊️flow-extension-brep/semio_s_plugin_flow_brep_component.d1bc20288bacb827.core2.wasm.gz.bin",
-   "bytes": 556
-  },
-  {
-   "path": "🧩️extension-modules/🧊️flow-extension-brep/semio_s_plugin_flow_brep_component.js",
-   "bytes": 829208
-  },
-  {
-   "path": "🧩️extension-modules/🧊️flow-extension-brep/🌉️bridge.js",
-   "bytes": 62311
-  },
-  {
-   "path": "🧩️extension-modules/🧊️flow-extension-brep/🔣️.json",
-   "bytes": 650757
-  },
-  {
-   "path": "🧩️extension-modules/🧊️flow-extension-brep/🛂️.descriptor.semio",
-   "bytes": 276584
-  },
-  {
-   "path": "🧩️extension-modules/🧊️flow-extension-brep/🟨️.js",
-   "bytes": 9688
-  },
-  {
-   "path": "🧩️extension-modules/🧊️flow-extension-brep/🧾️receipt.json",
-   "bytes": 657
-  },
-  {
-   "path": "🧩️extension-modules/🧮️flow-extension-math/semio_s_plugin_flow_math_component.86aa30be94d250a7.core3.wasm.gz.bin",
-   "bytes": 324
-  },
-  {
-   "path": "🧩️extension-modules/🧮️flow-extension-math/semio_s_plugin_flow_math_component.c386c02c4ac8982a.core.wasm.gz.bin",
-   "bytes": 7410216
-  },
-  {
-   "path": "🧩️extension-modules/🧮️flow-extension-math/semio_s_plugin_flow_math_component.d1bc20288bacb827.core2.wasm.gz.bin",
-   "bytes": 556
-  },
-  {
-   "path": "🧩️extension-modules/🧮️flow-extension-math/semio_s_plugin_flow_math_component.js",
-   "bytes": 829208
-  },
-  {
-   "path": "🧩️extension-modules/🧮️flow-extension-math/🌉️bridge.js",
-   "bytes": 62311
-  },
-  {
-   "path": "🧩️extension-modules/🧮️flow-extension-math/🔣️.json",
-   "bytes": 333463
-  },
-  {
-   "path": "🧩️extension-modules/🧮️flow-extension-math/🛂️.descriptor.semio",
-   "bytes": 143453
-  },
-  {
-   "path": "🧩️extension-modules/🧮️flow-extension-math/🟨️.js",
-   "bytes": 9688
-  },
-  {
-   "path": "🧩️extension-modules/🧮️flow-extension-math/🧾️receipt.json",
-   "bytes": 657
+   "bytes": 33841,
+   "sha256": "6c3c8f113f667a69a192ca60835920e4b2c0a993d3505dc7a81bc7b8efc8c8d2"
   },
   {
    "path": "🧾️packed.json",
-   "bytes": 50
+   "bytes": 50,
+   "sha256": "453be1f00dcc10d54b68ed928f6070a86a1a7db37d0ec8ba81ff09ab0ef4fe9b"
   }
  ],
- "build": "026c595a57b0cf6a",
- "trialIdentity": "5f516376-f938-4179-9d41-7065a090a865",
- "availability": {
-  "generation2d": true,
-  "generation3d": true
- }
+ "build": "1c0c50b4e23df402"
 }

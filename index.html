@@ -26,7 +26,7 @@
       (function () {
         var preferred = navigator.languages || [];
         for (var index = 0; index < preferred.length; index++) {
-          var language = String(preferred[index]).slice(0, 2).toLowerCase();
+          var language = String(preferred[index]).toLowerCase().split("-")[0];
           if (language === "en" || language === "de") return document.documentElement.setAttribute("lang", language);
         }
       })();
@@ -39,12 +39,9 @@
         margin: 0;
       }
     </style>
-    <script type="module" crossorigin src="./assets/🌐️-lFUC4CtX.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/preload-helper-C0vnYQH8.js">
-    <link rel="modulepreload" crossorigin href="./assets/🟦️-eCRRMAoL.js">
-    <link rel="stylesheet" crossorigin href="./assets/🌐️-DcyF-Umr.css">
-  <script>addEventListener("hashchange",function(){if(document.querySelector("#root canvas"))location.reload()})</script>
-<meta name="semio-trial-identity" content="5f516376-f938-4179-9d41-7065a090a865">
+    <script type="module" crossorigin src="./assets/🌐️-B7KIW6KF.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/🌐️-DzMZGMpx.css">
+  <meta name="semio-trial-identity" content="01f12a01-d22a-4f44-9e91-2f5afe3da0fb">
 </head>
   <body class="w-screen overflow-hidden bg-background text-foreground">
     <div class="h-full w-full" id="root"></div>
